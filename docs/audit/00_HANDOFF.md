@@ -1,6 +1,7 @@
 # 00 — HANDOFF (à lire en premier)
 
 ## État au 2026-11-19, 14 h 15 UTC (à lire d'abord)
+- **EN PAUSE depuis le 2026-11-19 (demande de l'utilisateur)** : il parcourt le site et dresse la liste de ce qu'il faut changer ou améliorer ; il donnera lui-même le signal pour reprendre (sa liste, puis les prérequis quand la société sera finalisée). Ne rien lancer avant.
 - **Lot hors lancement DÉPLOYÉ** avec l'accord de l'utilisateur : `main` = `50e8c2f` (avance rapide depuis `lot/hors-lancement`, aucune réécriture). Render API `dep-dbvg517f3r2c73c63cag` (live 14:09 UTC, 3 migrations appliquées en prod, vérifié par SQL en lecture) puis web `dep-dbvg6emtlv9c738p8v90`.
 - En ligne : S-15 (NestJS 11.2.11), S-17, S-22, S-24, S-25, P1-07, P1-08, P1-09, P1-14, P1-16, P1-17, U-11 à U-17, et les 3 défauts corrigés (profil locataire, demande de visite sans e-mail ni date, fausse 404 des fiches).
 - Vérifié en prod (lecture seule) : route de vérification foncière présente (401 sans jeton), catalogue des ventes avec la date de vérification et sans le nom du vérificateur, demande de visite aux champs vides acceptée par la validation, fiche inconnue 404, 20 pages publiques 0 violation CSP 0 erreur JS. CI GitHub `44540682546` verte (lint + parcours du catalogue dans Chrome sur Postgres jetable).
