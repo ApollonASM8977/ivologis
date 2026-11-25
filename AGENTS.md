@@ -1,7 +1,13 @@
 # AGENTS.md — IVOLOGIS (instructions pour tout agent IA travaillant sur ce dépôt)
 
-Dérivé de `_RESSOURCES/AGENTS-master.md` (version maître universelle), adapté au projet IVOLOGIS le 2026-11-17.
+Dérivé de la version maître universelle, adapté au projet IVOLOGIS le 2026-11-17.
 En cas de conflit, l'ordre de priorité est : demande explicite de l'utilisateur > ce fichier > version maître.
+
+> **Règles du propriétaire, communes à tous ses projets (depuis le 2026-11-25)** : la version maître est désormais `~/agents-rules/AGENTS-master.md` (dépôt privé `agents-rules` du propriétaire, cloné sur chacun de ses ordinateurs et chargé automatiquement par `~/.claude/CLAUDE.md`). Elle s'applique aussi ici, en particulier la synchronisation en début et en fin de session (section 0B : récupérer GitHub avant tout, envoyer avant de partir) et les règles permanentes (section 0C). Ce fichier reste prioritaire pour ce qui est propre à IVOLOGIS.
+>
+> **Branches (décision du propriétaire du 2026-11-25)** : on travaille et on teste sur `stg` ; `main` est la production : chaque envoi sur `main` redéploie `ivologis-web` et `ivologis-api` sur Render. On fusionne `stg` dans `main` seulement quand le propriétaire a validé, avec son accord. Plus de commits directs sur `main` (même avec `[skip render]`).
+>
+> **Dossier** : mini-PC `D:\My Project\Entreprise\IVOLOGIS` (anciennement `D:\My Project\IMMO+`).
 
 ## ✅ CHECKLISTS OBLIGATOIRES — à appliquer en premier, sur ce projet et sur TOUT site web, application ou autre projet
 
@@ -116,7 +122,7 @@ Objectif · Périmètre (dans / hors) · Tâches · Hypothèses · Critères d'a
 - Pas de `push --force`, pas de réécriture d'historique sans accord.
 
 ## 7. Cycle de travail
-Audit (lecture seule) → marché/légal sourcé → écarts → backlog → implémentation par petites tâches vérifiées → sécurité (continue, bloquante pour la mise en production) → design → QA finale. Le détail des phases est dans la version maître (`_RESSOURCES/AGENTS-master.md`, section 6).
+Audit (lecture seule) → marché/légal sourcé → écarts → backlog → implémentation par petites tâches vérifiées → sécurité (continue, bloquante pour la mise en production) → design → QA finale. Le détail des phases est dans la version maître (`~/agents-rules/AGENTS-master.md`, section 6).
 
 Par tâche : statut EN COURS → code → vérifications (section 8) → test réel sur `audit-qa` (API + navigateur, mobile 375 px pour l'interface) → statut FAIT avec preuve → HANDOFF → commit.
 
