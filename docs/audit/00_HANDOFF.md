@@ -1,5 +1,15 @@
 # 00 — HANDOFF (à lire en premier)
 
+## État complet au 2026-11-27 (à lire d'abord)
+- **Dossier** : `D:\My Project\Entreprise\IVOLOGIS` ; **branche de travail `stg`** (à jour avec GitHub) ; `main` = production (`b048455`, code en ligne = `50e8c2f`), on n'y écrit plus directement. Toujours **EN PAUSE** : l'utilisateur prépare sa liste de remarques ; reprise à son signal.
+- **Production vérifiée le 2026-11-27** : site et API en ligne avec la dernière version (route foncière 401 sans jeton, fiche inconnue 404, HSTS et CSP présents) ; l'API endormie a mis **58 s** à répondre (plan gratuit Render).
+- **Préparation à l'ouverture au public : ≈ 55 %** (estimation pondérée, méthode ci-dessous) :
+  - Produit (backlog P0 + P1, 35 points) : **80 %** — P0 16/18 (P0-16 2FA et P0-17 mots de passe : décision et action de l'utilisateur), P1 11 faits + 2 en partie (P1-06 vitrine : décision E-10 ; P1-14 : retour à un instant passé dans la console Neon) + 1 à faire (P1-13 cookie `httpOnly`, après le domaine) + 3 bloqués par des comptes (P1-10 e-mails, P1-11 paiement, P1-12 stockage). 100 % de ce qui se code sans l'utilisateur.
+  - Qualité et sécurité (2 checklists, 24 points applicables) : **83 %** — C1 16/19 (C1-2 CGU à faire relire par un juriste, C1-10 vitesse : 94-95 sur 3 pages en local, C1-19 traduction des annonces : clé DeepL) ; C2 4/5 applicables (C2-1 : mots de passe de test à changer) ; C2-3 et C2-5 sans objet.
+  - Prérequis d'ouverture (10, `17_PLAN_LANCEMENT.md`) : **≈ 5 %** — seul le n° 8 est entamé (test de restauration fait en partie) ; les autres attendent la société (D-17).
+  - Pondération : produit 40 %, qualité 25 %, prérequis 35 % (bloquants : on n'ouvre pas sans eux).
+- Le dernier commit local de `main` (note de pause) est déjà sur `stg` : `main` local réaligné sur `origin/main` le 2026-11-27, rien de perdu.
+
 ## État au 2026-11-19, 14 h 15 UTC (à lire d'abord)
 - **EN PAUSE depuis le 2026-11-19 (demande de l'utilisateur)** : il parcourt le site et dresse la liste de ce qu'il faut changer ou améliorer ; il donnera lui-même le signal pour reprendre (sa liste, puis les prérequis quand la société sera finalisée). Ne rien lancer avant.
 - **Lot hors lancement DÉPLOYÉ** avec l'accord de l'utilisateur : `main` = `50e8c2f` (avance rapide depuis `lot/hors-lancement`, aucune réécriture). Render API `dep-dbvg517f3r2c73c63cag` (live 14:09 UTC, 3 migrations appliquées en prod, vérifié par SQL en lecture) puis web `dep-dbvg6emtlv9c738p8v90`.
