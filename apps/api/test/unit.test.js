@@ -431,3 +431,15 @@ test("champs facultatifs vides : retirés s'ils ne sont pas du texte libre (dema
   // Paramètres de route / requête : non concernés.
   assert.deepEqual(pipe.transform({ q: "" }, { type: "query", metatype: CreateVisitRequestDto }), { q: "" });
 });
+
+test("S-26 recherche : q reçu en liste (?q=a&q=b) devient un texte vide, limite de 80 caractères tenue", () => {
+  const { SearchController } = require("../dist/src/search/search.controller.js");
+  const seen = [];
+  const controller = new SearchController({ search: (term) => (seen.push(term), {}) });
+  controller.search(["villa", "cocody"]);
+  controller.search("x".repeat(200));
+  controller.search(undefined);
+  assert.deepEqual(seen.map((t) => typeof t), ["string", "string", "string"]);
+  assert.equal(seen[0], "");
+  assert.equal(seen[1].length, 80);
+});

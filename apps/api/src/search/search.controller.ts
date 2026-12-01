@@ -12,7 +12,9 @@ export class SearchController {
 
   @Roles(UserRole.SUPER_ADMIN, UserRole.ADMIN_AGENT)
   @Get()
-  search(@Query("q") q = "") {
-    return this.searchService.search(q.slice(0, 80));
+  search(@Query("q") q: unknown) {
+    // S-26 : `?q=a&q=b` arrive en liste ; seul un texte est cherché, et jamais plus de 80 caractères.
+    const text = typeof q === "string" ? q : "";
+    return this.searchService.search(text.slice(0, 80));
   }
 }
