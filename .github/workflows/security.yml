@@ -15,4 +15,4 @@ permissions:
 
 jobs:
   scan:
-    uses: ApollonASM8977/security-kit/.github/workflows/scan.yml@2f645f99b5f4877ac8f8d6de123373df2d027dd8 # stg, pilot of 2026-12-01
+    uses: ApollonASM8977/security-kit/.github/workflows/scan.yml@68a988d929f2a6460e84ff7b6f0eeedd99f7c7db # stg, pilot of 2026-12-01

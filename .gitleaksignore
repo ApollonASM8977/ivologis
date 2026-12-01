@@ -1,0 +1,5 @@
+# False positives proven on 2026-12-01 (security-kit pilot, decision D-21). A real secret is revoked, never listed here.
+# A deliberately unsigned "alg: none" JWT used by the security test to check that the API refuses it.
+3971512d3c374c2a3ed665dee885d6e873c01d79:apps/api/test/qa-securite.mjs:generic-api-key:38
+# Two Render deploy ids (dep-...) written in the handoff: identifiers, not credentials.
+8af867bd0cd100679ee6c2f008fdb3ef19df6c76:docs/audit/00_HANDOFF.md:generic-api-key:11
