@@ -1,0 +1,23 @@
+# Monthly update pull requests to stg (never to main, which deploys). Takes effect once on the default branch.
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    target-branch: stg
+    schedule:
+      interval: monthly
+    cooldown:
+      default-days: 7 # a release younger than a week is not proposed
+    groups:
+      actions:
+        patterns: ["*"]
+  - package-ecosystem: npm
+    directory: / # npm workspaces: the root package-lock.json covers apps/api, apps/web and packages/shared
+    target-branch: stg
+    schedule:
+      interval: monthly
+    cooldown:
+      default-days: 7
+    groups:
+      minor-and-patch:
+        update-types: [minor, patch]

@@ -1,5 +1,9 @@
 # 00 — HANDOFF (à lire en premier)
 
+## 2026-12-01 — kit de sécurité commun (pilote, D-21)
+- Accord du propriétaire « Oui, choix recommandés » (session qui équipe tous ses projets) : `security.yml` et `dependabot.yml` ajoutés sur `stg` ; alertes Dependabot et CodeQL activées sur le dépôt. Aucun code produit modifié, rien déployé : la **pause produit** ci-dessous continue.
+- Rapport : `docs/audit/SECURITY_REPORT.md` (dépôt public : compteurs seulement). Le passage du lundi et Dependabot démarreront à la prochaine fusion `stg` → `main` validée par le propriétaire.
+
 ## État complet au 2026-11-27 (à lire d'abord)
 - **Dossier** : `D:\My Project\Entreprise\IVOLOGIS` ; **branche de travail `stg`** (à jour avec GitHub) ; `main` = production (`b048455`, code en ligne = `50e8c2f`), on n'y écrit plus directement. Toujours **EN PAUSE** : l'utilisateur prépare sa liste de remarques ; reprise à son signal.
 - **Production vérifiée le 2026-11-27** : site et API en ligne avec la dernière version (route foncière 401 sans jeton, fiche inconnue 404, HSTS et CSP présents) ; l'API endormie a mis **58 s** à répondre (plan gratuit Render).
