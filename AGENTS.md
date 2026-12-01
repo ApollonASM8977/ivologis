@@ -121,6 +121,10 @@ Objectif · Périmètre (dans / hors) · Tâches · Hypothèses · Critères d'a
 - Message de commit seul, format `type(ID): message` en français. **Jamais de ligne `Co-Authored-By`.**
 - Pas de `push --force`, pas de réécriture d'historique sans accord.
 
+**Conseil** (version maître, section 3D)
+- Experts par défaut : Terrain local, Finance / business, Juridique / conformité (bail, données personnelles), Sécurité Blue Team.
+- Les verdicts du conseil vont dans `docs/audit/05_DECISIONS.md` (pas dans `docs/agent/`), les inconnues dans `00_HANDOFF.md` (« Attend l'utilisateur »).
+
 ## 7. Cycle de travail
 Audit (lecture seule) → marché/légal sourcé → écarts → backlog → implémentation par petites tâches vérifiées → sécurité (continue, bloquante pour la mise en production) → design → QA finale. Le détail des phases est dans la version maître (`~/agents-rules/AGENTS-master.md`, section 6).
 
