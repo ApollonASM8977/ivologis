@@ -3,6 +3,7 @@
 ## 2026-12-01 — kit de sécurité commun (pilote, D-21)
 - Accord du propriétaire « Oui, choix recommandés » (session qui équipe tous ses projets) : `security.yml` et `dependabot.yml` ajoutés sur `stg` ; alertes Dependabot et CodeQL activées sur le dépôt. Aucun code produit modifié, rien déployé : la **pause produit** ci-dessous continue.
 - Rapport : `docs/audit/SECURITY_REPORT.md` (dépôt public : compteurs seulement). Le passage du lundi et Dependabot démarreront à la prochaine fusion `stg` → `main` validée par le propriétaire.
+- **Premier rapport (stg `6cc4354`)** : 2 « secrets » de gitleaks = faux positifs prouvés (jeton « alg: none » volontaire de `qa-securite.mjs`, identifiants de déploiement Render dans ce fichier), listés dans `.gitleaksignore` ; 6 dépendances vulnérables, toutes de **développement** (cross-spawn critique sous Windows, minimatch, glob, terser : 5 alertes Dependabot sur `main`) ; Semgrep : 7 actions épinglées par étiquette dans `ci.yml`/`lighthouse.yml`, 2 avis mineurs ; CodeQL : **S-26** (faible en pratique) et `ci.yml` sans bloc `permissions` (2 alertes). Rien corrigé : à proposer au propriétaire.
 
 ## État complet au 2026-11-27 (à lire d'abord)
 - **Dossier** : `D:\My Project\Entreprise\IVOLOGIS` ; **branche de travail `stg`** (à jour avec GitHub) ; `main` = production (`b048455`, code en ligne = `50e8c2f`), on n'y écrit plus directement. Toujours **EN PAUSE** : l'utilisateur prépare sa liste de remarques ; reprise à son signal.
